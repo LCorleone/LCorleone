@@ -1,0 +1,45 @@
+name: pixel cards
+
+on:
+  schedule:
+    - cron: "23 0 * * *" # daily, 00:23 UTC
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - scripts/**
+      - .github/workflows/pixel-cards.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pixel-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Draw cards
+        run: python scripts/build_cards.py
+        env:
+          # Optional: add a PROFILE_TOKEN secret (classic PAT, read:user) to
+          # count private contributions exactly as your profile shows them.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets data README.md
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: refresh pixel cards"
+          git push
