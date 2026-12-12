@@ -3,7 +3,7 @@
 <!-- pixel-cards:start -->
 <img src="assets/header.svg" width="100%" alt="JULY LU · AI AGENT ARCHITECT · GATEWAY BUILDER · NO VICTORY. NO SURVIVE." />
 
-<img src="assets/status.svg" width="100%" alt="Status: LV 16 · 2859 EXP · class Agent architect · traits: Ships daily · Systems-first · Worktree native · perks: Pi agents · Llm gateways · Garmin telemetry · Hold&#x27;em gto · 285 stars · 56 public repos · 21 followers · best week 297 contributions" />
+<img src="assets/status.svg" width="100%" alt="Status: LV 16 · 2860 EXP · class Agent architect · traits: Ships daily · Systems-first · Worktree native · perks: Pi agents · Llm gateways · Garmin telemetry · Hold&#x27;em gto · 285 stars · 56 public repos · 21 followers · best week 297 contributions" />
 
 <img src="assets/achievements.svg" width="100%" alt="Achievements 2026: 26 stars · pi-desktop (native RPC shell for the pi agent); V1.9.1 pi-desktop release (context-usage calibration &amp; scope retry); 6 sports-science models (hrv baselines · acwr · recovery); 2 gateways in service (one-api idempotent refunds · magpie tool_use guard)" />
 
@@ -15,7 +15,7 @@
 <a href="https://github.com/LCorleone/garmin-miniapp"><img src="assets/cart-garmin.svg" width="195" alt="GARMIN-MINIAPP — mygo desktop + hrv telemetry · github.com/LCorleone/garmin-miniapp" /></a><a href="https://github.com/LCorleone/pi-desktop"><img src="assets/cart-pidesktop.svg" width="195" alt="PI-DESKTOP — native shell for the pi agent · github.com/LCorleone/pi-desktop · 27 stars" /></a><a href="https://github.com/LCorleone/pi-subagents"><img src="assets/cart-subagents.svg" width="195" alt="PI-SUBAGENTS — async multi-agent workflow lanes · github.com/LCorleone/pi-subagents" /></a><a href="https://github.com/LCorleone/poker"><img src="assets/cart-poker.svg" width="195" alt="POKER — hold&#x27;em gto + llm personas · github.com/LCorleone/poker" /></a>
 </p>
 
-<img src="assets/journey.svg" width="100%" alt="The last year as a platformer level: 2859 contributions, best week 297" />
+<img src="assets/journey.svg" width="100%" alt="The last year as a platformer level: 2860 contributions, best week 297" />
 <!-- pixel-cards:end -->
 
 </div>
